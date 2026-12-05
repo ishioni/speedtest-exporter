@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.2.9](https://github.com/ishioni/speedtest-exporter/compare/0.2.8...0.2.9) (2026-12-05)
+
+
+### Miscellaneous Chores
+
+* **github-action:** update action jdx/mise-action (v5.3.0 → v5.4.0) ([#143](https://github.com/ishioni/speedtest-exporter/issues/143)) ([4c7b819](https://github.com/ishioni/speedtest-exporter/commit/4c7b8190e9f972a01d7e9c4daf68f8314af170a4))
+* **github-action:** update github-actions ([#139](https://github.com/ishioni/speedtest-exporter/issues/139)) ([c07c989](https://github.com/ishioni/speedtest-exporter/commit/c07c9895091f2b7f1088cc294ad5dcb3592ced96))
+* **github-action:** update github-actions ([#147](https://github.com/ishioni/speedtest-exporter/issues/147)) ([0367602](https://github.com/ishioni/speedtest-exporter/commit/0367602bda46a8b3167e211e8868f281c9312b17))
+* **github-release:** update release norwoodj/helm-docs (v1.14.2 → v1.15.1) ([#144](https://github.com/ishioni/speedtest-exporter/issues/144)) ([d48b93f](https://github.com/ishioni/speedtest-exporter/commit/d48b93f28e78a0bdf0b998d48e1ced407583be7b))
+* **mise:** update mise tools ([#140](https://github.com/ishioni/speedtest-exporter/issues/140)) ([8f68638](https://github.com/ishioni/speedtest-exporter/commit/8f6863841177b56451f33280f5be3df5878b71e4))
+* **mise:** update mise tools ([#141](https://github.com/ishioni/speedtest-exporter/issues/141)) ([d120d21](https://github.com/ishioni/speedtest-exporter/commit/d120d212373a71536df075998c411abba377f6a2))
+* **mise:** update tool helm-docs (1.14.2 → 1.15.1) ([#146](https://github.com/ishioni/speedtest-exporter/issues/146)) ([790cc8f](https://github.com/ishioni/speedtest-exporter/commit/790cc8fa67e3d03087b652a8161674f85326a01e))
+* **mise:** update tool node (26.13.1 → v26.14.0) ([#145](https://github.com/ishioni/speedtest-exporter/issues/145)) ([09f71d9](https://github.com/ishioni/speedtest-exporter/commit/09f71d9acf51e0640d81fcb17021bea56c22f57e))
+* **mise:** update tool zizmor (1.32.0 → 1.33.1) ([#137](https://github.com/ishioni/speedtest-exporter/issues/137)) ([459862a](https://github.com/ishioni/speedtest-exporter/commit/459862a20bea2d8ecf898c5be3b5af4e37959ed6))
+
 ## [0.2.8](https://github.com/ishioni/speedtest-exporter/compare/0.2.7...0.2.8) (2026-11-25)
 
 
