@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.2.9](https://github.com/ishioni/speedtest-exporter/compare/0.2.8...0.2.9) (2026-12-12)
+
+
+### Miscellaneous Chores
+
+* **container:** update image grafana/grafana (13.3.2 → 13.4.0) ([#149](https://github.com/ishioni/speedtest-exporter/issues/149)) ([36efd56](https://github.com/ishioni/speedtest-exporter/commit/36efd56ac4dd76913c71d223b28286290bf62414))
+* **container:** update image prom/prometheus (v3.16.0 → v3.17.0) ([#154](https://github.com/ishioni/speedtest-exporter/issues/154)) ([69bd8a2](https://github.com/ishioni/speedtest-exporter/commit/69bd8a24a5e1bd31e4d66e7d4089ee5f18b7873a))
+* **github-action:** update action jdx/mise-action (v5.3.0 → v5.4.0) ([#143](https://github.com/ishioni/speedtest-exporter/issues/143)) ([4c7b819](https://github.com/ishioni/speedtest-exporter/commit/4c7b8190e9f972a01d7e9c4daf68f8314af170a4))
+* **github-action:** update github-actions ([#139](https://github.com/ishioni/speedtest-exporter/issues/139)) ([c07c989](https://github.com/ishioni/speedtest-exporter/commit/c07c9895091f2b7f1088cc294ad5dcb3592ced96))
+* **github-action:** update github-actions ([#147](https://github.com/ishioni/speedtest-exporter/issues/147)) ([0367602](https://github.com/ishioni/speedtest-exporter/commit/0367602bda46a8b3167e211e8868f281c9312b17))
+* **github-release:** update release norwoodj/helm-docs (v1.14.2 → v1.15.1) ([#144](https://github.com/ishioni/speedtest-exporter/issues/144)) ([d48b93f](https://github.com/ishioni/speedtest-exporter/commit/d48b93f28e78a0bdf0b998d48e1ced407583be7b))
+* **go:** update module go (1.27.4 → 1.27.5) ([#150](https://github.com/ishioni/speedtest-exporter/issues/150)) ([b2cd4d0](https://github.com/ishioni/speedtest-exporter/commit/b2cd4d0744e3a681230ae77aab9ae9fd59614cd0))
+* **mise:** update mise tools ([#140](https://github.com/ishioni/speedtest-exporter/issues/140)) ([8f68638](https://github.com/ishioni/speedtest-exporter/commit/8f6863841177b56451f33280f5be3df5878b71e4))
+* **mise:** update mise tools ([#141](https://github.com/ishioni/speedtest-exporter/issues/141)) ([d120d21](https://github.com/ishioni/speedtest-exporter/commit/d120d212373a71536df075998c411abba377f6a2))
+* **mise:** update mise tools ([#152](https://github.com/ishioni/speedtest-exporter/issues/152)) ([f64a73e](https://github.com/ishioni/speedtest-exporter/commit/f64a73e446200caedecce904713b6746fa849fcc))
+* **mise:** update tool helm-docs (1.14.2 → 1.15.1) ([#146](https://github.com/ishioni/speedtest-exporter/issues/146)) ([790cc8f](https://github.com/ishioni/speedtest-exporter/commit/790cc8fa67e3d03087b652a8161674f85326a01e))
+* **mise:** update tool lefthook (2.2.4 → 2.3.1) ([#148](https://github.com/ishioni/speedtest-exporter/issues/148)) ([d4e5038](https://github.com/ishioni/speedtest-exporter/commit/d4e503884c2c7ea6134404cfb702a9a1df029976))
+* **mise:** update tool node (26.13.1 → v26.14.0) ([#145](https://github.com/ishioni/speedtest-exporter/issues/145)) ([09f71d9](https://github.com/ishioni/speedtest-exporter/commit/09f71d9acf51e0640d81fcb17021bea56c22f57e))
+* **mise:** update tool node (26.14.0 → v26.15.0) ([#153](https://github.com/ishioni/speedtest-exporter/issues/153)) ([4bc51d1](https://github.com/ishioni/speedtest-exporter/commit/4bc51d1a7e0bafd3cde3e057a8ae16faa7a6c662))
+* **mise:** update tool zizmor (1.32.0 → 1.33.1) ([#137](https://github.com/ishioni/speedtest-exporter/issues/137)) ([459862a](https://github.com/ishioni/speedtest-exporter/commit/459862a20bea2d8ecf898c5be3b5af4e37959ed6))
+
 ## [0.2.8](https://github.com/ishioni/speedtest-exporter/compare/0.2.7...0.2.8) (2026-11-25)
 
 
