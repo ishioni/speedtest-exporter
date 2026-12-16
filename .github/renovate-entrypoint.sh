@@ -9,7 +9,7 @@ curl -fsSL \
 helm-docs --version
 
 # renovate: datasource=github-releases depName=dadav/helm-schema
-HELM_SCHEMA_VERSION=0.24.0
+HELM_SCHEMA_VERSION=0.25.0
 curl -fsSL \
     "https://github.com/dadav/helm-schema/releases/download/${HELM_SCHEMA_VERSION#v}/helm-schema_${HELM_SCHEMA_VERSION#v}_Linux_x86_64.tar.gz" \
         | tar -xz -C /usr/local/bin helm-schema
